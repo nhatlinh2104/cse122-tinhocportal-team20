@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Logo 4: Tech Scholar (Mũ cử nhân + con trỏ học thuật) -->
+  <defs>
+    <linearGradient id="ts-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6a3bd8"/>
+      <stop offset="55%" stop-color="#2451d8"/>
+      <stop offset="100%" stop-color="#0e8fa3"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#ts-bg)"/>
+  <!-- Vành sáng nhẹ -->
+  <rect x="7" y="7" width="50" height="50" rx="15" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <!-- Mũ cử nhân cách điệu -->
+  <path d="M32 14L52 24.5L32 35L12 24.5L32 14Z" fill="#fffdf6"/>
+  <!-- Nút play / tam giác năng động giữa mũ -->
+  <path d="M29.5 21L36.5 24.5L29.5 28V21Z" fill="#2451d8"/>
+  <!-- Thân mũ bên dưới -->
+  <path d="M19 30.5V40C19 43.2 24.8 47 32 47C39.2 47 45 43.2 45 40V30.5L32 37.5L19 30.5Z" fill="#fffdf6" fill-opacity="0.9"/>
+  <!-- Tua mũ màu cam PPT -->
+  <line x1="50" y1="26" x2="50" y2="41" stroke="#e8a020" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="50" cy="43" r="3.4" fill="#e04e1b"/>
+</svg>

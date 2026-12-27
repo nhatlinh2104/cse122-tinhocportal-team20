@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực hành mô phỏng — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23157a4a'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="student-practice" data-role="student" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="student-dashboard.html">Bảng điều khiển</a> <span>›</span> <span>Thực hành phần mềm</span></nav>
+        <div class="flex-between">
+          <div>
+            <h1>Thực hành mô phỏng chuẩn văn phòng</h1>
+            <p class="lead">Chọn chế độ <b>Tự tìm nút</b> hoặc <b>Thi thật</b> (tắt gợi ý, đếm ngược thời gian, chấm điểm tự động) để luyện tập sát như trên Word, Excel, PowerPoint thật.</p>
+          </div>
+          <div class="flex flex-wrap mono" style="gap:10px">
+            <span class="chip chip-ink" style="font-size:.88rem;padding:7px 13px">⏱ <b id="pd-timer">00:00</b></span>
+            <span class="chip chip-danger" style="font-size:.88rem;padding:7px 13px">✗ <b id="pd-mistakes">0</b> sai</span>
+            <span class="chip chip-excel" style="font-size:.88rem;padding:7px 13px">★ <b id="pd-score">10.0</b>đ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs mt-2" id="pd-tabs"></div>
+
+      <div class="pd-mode-bar mb-2" id="pd-modes">
+        <span class="small" style="font-weight:700;color:var(--ink-2)">Chế độ luyện:</span>
+        <button type="button" class="pd-mode-btn" data-mode="guided" title="Hiện vòng vàng hướng dẫn & tự mở tab">🟢 Hướng dẫn</button>
+        <button type="button" class="pd-mode-btn on" data-mode="standard" title="Không vòng sáng gợi ý — tự tìm tab và bấm nút">🟡 Tự tìm nút</button>
+        <button type="button" class="pd-mode-btn" data-mode="exam" title="Đếm ngược thời gian, khóa gợi ý, trừ điểm nghiêm">🔴 Thi thật</button>
+        <span class="spacer"></span>
+        <span class="chip chip-ink mono" id="pd-level-badge">—</span>
+      </div>
+
+      <div class="grid pd-layout" id="pd-layout">
+        <div>
+          <div class="flex-between mb-2" style="gap:10px">
+            <select class="select" id="pd-practice" style="max-width:460px"></select>
+            <div class="flex" style="gap:8px">
+              <button type="button" class="btn btn-ghost btn-sm" id="pd-hint">💡 Gợi ý</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="pd-reset">↺ Làm lại</button>
+            </div>
+          </div>
+          <div id="pd-scenario" class="ls-scenario mb-2" style="display:none"></div>
+          <div id="pd-sim"></div>
+          <div id="pd-ai-zone"></div>
+        </div>
+        <aside>
+          <div class="card" style="position:sticky;top:calc(var(--nav-h) + 16px)">
+            <div class="card-title"><h3 id="pd-title" style="font-size:1rem">Yêu cầu bài tập</h3><span class="chip chip-word mono" id="pd-count">0/0</span></div>
+            <p class="small muted mb-2" id="pd-desc"></p>
+            <div class="progress pg-excel mb-2"><span id="pd-bar" style="width:0%"></span></div>
+            <div id="pd-steps"></div>
+            <div id="pd-submit-zone"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/sim.js"></script>
+  <script src="../js/modules/student-ai.js"></script>
+  <script src="../js/modules/student-practice.js"></script>
+</body>
+</html>

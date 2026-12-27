@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chọn Logo — TinHocPortal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #f6f1e6; --card: #fffdf6; --ink: #1b2130; --muted: #5a6275; --line: #e0d7c3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Be Vietnam Pro", system-ui, sans-serif; background: var(--bg); color: var(--ink); padding: 36px 20px 64px; }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    p.lead { margin: 0 0 28px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; padding: 22px;
+      box-shadow: 0 10px 30px -14px rgba(27,33,48,.18);
+    }
+    .card.old { opacity: .82; border-style: dashed; }
+    .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .tag { font-family: "JetBrains Mono", monospace; font-size: .72rem; font-weight: 700; background: #efe7d6; padding: 4px 9px; border-radius: 999px; }
+    .stage-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .stage { display: grid; place-items: center; padding: 20px; border-radius: 12px; border: 1px solid var(--line); }
+    .stage.light { background: #fffdf6; }
+    .stage.dark { background: #141824; border-color: #2d3549; }
+    .stage img { width: 72px; height: 72px; }
+    .nav-prev {
+      display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 10px;
+      border: 1px solid var(--line); background: #fffdf6; margin-bottom: 10px;
+    }
+    .nav-prev.dark { background: #1c2231; border-color: #2d3549; color: #f1ecdf; }
+    .nav-prev img { width: 34px; height: 34px; }
+    .nav-prev b { display: block; font-size: .96rem; line-height: 1.1; }
+    .nav-prev small { font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; opacity: .65; }
+    .sizes { display: flex; align-items: center; gap: 10px; font-size: .75rem; color: var(--muted); font-family: "JetBrains Mono", monospace; margin-top: 8px; }
+    .sizes img { vertical-align: middle; }
+    h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+    .desc { margin: 0; font-size: .84rem; color: var(--muted); line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>5 mẫu logo mới cho TinHocPortal</h1>
+    <p class="lead">Xem trước trên nền sáng, nền tối, thanh navbar và kích thước favicon (16px / 24px / 36px). Bạn thích mẫu số mấy (<b>1–5</b>) thì nhắn mình áp vào toàn bộ website nhé!</p>
+    <div class="grid">
+      <div class="card">
+        <div class="head"><strong>Mẫu #1</strong><span class="tag">Keycap Tri-Office</span></div>
+        <div class="stage-row">
+          <div class="stage light"><img src="logo-1-keycap.svg" alt="Logo 1"></div>
+          <div class="stage dark"><img src="logo-1-keycap.svg" alt="Logo 1 dark"></div>
+        </div>
+        <div class="nav-prev"><img src="logo-1-keycap.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <div class="nav-prev dark"><img src="logo-1-keycap.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <h3>Phím bấm bộ ba Office</h3>
+        <p class="desc">Hình phím cơ đồng bộ các phím tắt bay trên trang chủ, thanh chữ T chia 3 màu Word · Excel · PowerPoint + chấm nhấn vàng.</p>
+        <div class="sizes"><span>Favicon:</span><img src="logo-1-keycap.svg" width="16" height="16">16px <img src="logo-1-keycap.svg" width="24" height="24">24px <img src="logo-1-keycap.svg" width="36" height="36">36px</div>
+      </div>
+
+      <div class="card">
+        <div class="head"><strong>Mẫu #2</strong><span class="tag">Portal Window</span></div>
+        <div class="stage-row">
+          <div class="stage light"><img src="logo-2-portal.svg" alt="Logo 2"></div>
+          <div class="stage dark"><img src="logo-2-portal.svg" alt="Logo 2 dark"></div>
+        </div>
+        <div class="nav-prev"><img src="logo-2-portal.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <div class="nav-prev dark"><img src="logo-2-portal.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <h3>Cửa sổ ứng dụng & dấu nhắc</h3>
+        <p class="desc">Hiện đại, rõ nét kiểu EdTech/SaaS: khung phần mềm 3 chấm Office và biểu tượng <code>&gt;_</code> nhấn mạnh "học bằng cách làm thật".</p>
+        <div class="sizes"><span>Favicon:</span><img src="logo-2-portal.svg" width="16" height="16">16px <img src="logo-2-portal.svg" width="24" height="24">24px <img src="logo-2-portal.svg" width="36" height="36">36px</div>
+      </div>
+
+      <div class="card">
+        <div class="head"><strong>Mẫu #3</strong><span class="tag">Tri-Ribbon Stack</span></div>
+        <div class="stage-row">
+          <div class="stage light"><img src="logo-3-ribbons.svg" alt="Logo 3"></div>
+          <div class="stage dark"><img src="logo-3-ribbons.svg" alt="Logo 3 dark"></div>
+        </div>
+        <div class="nav-prev"><img src="logo-3-ribbons.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <div class="nav-prev dark"><img src="logo-3-ribbons.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <h3>3 thẻ Word · Excel · PowerPoint</h3>
+        <p class="desc">Xếp lớp năng động 3 thẻ tài liệu đúng bộ màu Office, có chi tiết ô bảng tính và biểu đồ tròn — nhận diện cực nhanh.</p>
+        <div class="sizes"><span>Favicon:</span><img src="logo-3-ribbons.svg" width="16" height="16">16px <img src="logo-3-ribbons.svg" width="24" height="24">24px <img src="logo-3-ribbons.svg" width="36" height="36">36px</div>
+      </div>
+
+      <div class="card">
+        <div class="head"><strong>Mẫu #4</strong><span class="tag">Tech Scholar</span></div>
+        <div class="stage-row">
+          <div class="stage light"><img src="logo-4-scholar.svg" alt="Logo 4"></div>
+          <div class="stage dark"><img src="logo-4-scholar.svg" alt="Logo 4 dark"></div>
+        </div>
+        <div class="nav-prev"><img src="logo-4-scholar.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <div class="nav-prev dark"><img src="logo-4-scholar.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <h3>Mũ cử nhân & nút Play</h3>
+        <p class="desc">Đậm chất học thuật đại học kết hợp biểu tượng tương tác (Play) trên nền chuyển sắc tím–xanh–lục lam rất nổi bật.</p>
+        <div class="sizes"><span>Favicon:</span><img src="logo-4-scholar.svg" width="16" height="16">16px <img src="logo-4-scholar.svg" width="24" height="24">24px <img src="logo-4-scholar.svg" width="36" height="36">36px</div>
+      </div>
+
+      <div class="card">
+        <div class="head"><strong>Mẫu #5</strong><span class="tag">Textbook Grid</span></div>
+        <div class="stage-row">
+          <div class="stage light"><img src="logo-5-grid.svg" alt="Logo 5"></div>
+          <div class="stage dark"><img src="logo-5-grid.svg" alt="Logo 5 dark"></div>
+        </div>
+        <div class="nav-prev"><img src="logo-5-grid.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <div class="nav-prev dark"><img src="logo-5-grid.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <h3>Lưới chữ T kiểu giáo trình</h3>
+        <p class="desc">Ăn khớp 100% với viền đậm + bóng cứng của các ô <code>01</code>, <code>02</code> trên trang chủ — chữ T ghép từ các ô màu Office.</p>
+        <div class="sizes"><span>Favicon:</span><img src="logo-5-grid.svg" width="16" height="16">16px <img src="logo-5-grid.svg" width="24" height="24">24px <img src="logo-5-grid.svg" width="36" height="36">36px</div>
+      </div>
+
+      <div class="card old">
+        <div class="head"><strong>Logo hiện tại</strong><span class="tag">Để so sánh</span></div>
+        <div class="stage-row">
+          <div class="stage light"><img src="../favicon.svg" alt="Logo hiện tại"></div>
+          <div class="stage dark"><img src="../favicon.svg" alt="Logo hiện tại dark"></div>
+        </div>
+        <div class="nav-prev"><img src="../favicon.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <div class="nav-prev dark"><img src="../favicon.svg" alt=""><span><b>TinHocPortal</b><small>CSE122 · Tin học đại cương</small></span></div>
+        <h3>Chữ T▸ cũ</h3>
+        <p class="desc">Mẫu ban đầu để bạn đặt cạnh so sánh với 5 mẫu mới.</p>
+        <div class="sizes"><span>Favicon:</span><img src="../favicon.svg" width="16" height="16">16px <img src="../favicon.svg" width="24" height="24">24px <img src="../favicon.svg" width="36" height="36">36px</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

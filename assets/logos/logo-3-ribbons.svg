@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Logo 3: Tri-Ribbon Stack (Word + Excel + PowerPoint) -->
+  <defs>
+    <filter id="rs-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1b2130" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#fffdf6" stroke="#e0d7c3" stroke-width="2"/>
+  <!-- 3 thẻ chồng lớp Office -->
+  <rect x="13" y="19" width="22" height="28" rx="6" transform="rotate(-12 13 19)" fill="#2451d8" filter="url(#rs-sh)"/>
+  <rect x="22" y="15" width="22" height="30" rx="6" fill="#157a4a" filter="url(#rs-sh)"/>
+  <rect x="31" y="18" width="22" height="28" rx="6" transform="rotate(12 31 18)" fill="#e04e1b" filter="url(#rs-sh)"/>
+  <!-- Đường kẻ tối giản trên thẻ PowerPoint -->
+  <circle cx="42" cy="30" r="4.5" fill="#fffdf6" fill-opacity="0.92"/>
+  <path d="M42 25.5V30H46.5" stroke="#e04e1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Chấm lưới trên thẻ Excel -->
+  <rect x="26.5" y="21" width="4" height="4" rx="1" fill="#fffdf6" fill-opacity="0.85"/>
+  <rect x="26.5" y="27.5" width="4" height="4" rx="1" fill="#fffdf6" fill-opacity="0.6"/>
+  <rect x="26.5" y="34" width="4" height="4" rx="1" fill="#fffdf6" fill-opacity="0.4"/>
+</svg>

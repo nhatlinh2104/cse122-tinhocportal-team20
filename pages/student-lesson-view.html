@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài giảng — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232451d8'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="student-lesson" data-role="student" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="student-dashboard.html">Bảng điều khiển</a> <span>›</span> <a href="student-curriculum.html">Giáo trình</a> <span>›</span> <span>Bài giảng thực hành</span></nav>
+        <h1>Bài giảng tương tác & thực hành trực tiếp</h1>
+        <p class="lead">Mỗi bài gắn với một tình huống thực tế của sinh viên: đọc nhanh ý chính, xem ví dụ trước/sau, làm thử ngay trên giao diện mô phỏng và chốt kiến thức bằng kiểm tra nhanh.</p>
+      </div>
+      <div class="mt-3 ls-3col" id="ls-layout">
+        <aside class="card ls-sidebar" style="padding:14px">
+          <a class="small" href="student-curriculum.html" style="display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--ink-2);margin-bottom:10px">← Giáo trình CSE122</a>
+          <div class="card-title" style="margin-bottom:8px">
+            <h3 style="font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">Các bài học</h3>
+            <span class="chip chip-ink mono" id="ls-total-chip">0</span>
+          </div>
+          <input type="search" class="input mb-2" id="ls-search" placeholder="Tìm bài học…" style="padding:6px 10px;font-size:.8rem">
+          <div id="ls-list"></div>
+        </aside>
+        <div id="ls-main" class="ls-center"></div>
+        <aside class="card ls-rightbar" id="ls-rightbar" style="padding:14px"></aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/sim.js"></script>
+  <script src="../js/modules/lesson-labs.js"></script>
+  <script src="../js/modules/student-lesson.js"></script>
+</body>
+</html>

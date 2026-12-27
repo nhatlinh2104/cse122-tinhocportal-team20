@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theo dõi quy trình vận hành — TinHocPortal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236a3bd8'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="workflow-tracker" data-role="any" data-root="../">
+  <header id="site-nav"></header>
+  <main>
+    <div class="container-wide">
+      <div class="page-head">
+        <nav class="crumbs"><a href="../index.html">Trang chủ</a> <span>›</span> <span id="wt-role-crumb">Vận hành</span> <span>›</span> <span>Theo dõi quy trình</span></nav>
+        <div class="flex-between">
+          <div>
+            <h1>Theo dõi quy trình vận hành</h1>
+            <p class="lead">Mục theo dõi riêng cho Giảng viên & Quản trị qua 7 bước từ đăng nhập, nghiệp vụ, AI hỗ trợ đến duyệt xử lý và hoàn tất báo cáo.</p>
+          </div>
+          <div class="flex">
+            <span class="chip chip-violet" id="wt-role-badge">Vai trò</span>
+            <a class="btn btn-ghost btn-sm" id="wt-dash-link" href="#">← Về bảng điều khiển</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-4 mt-3" id="wt-stats"></div>
+
+      <div class="card mt-3">
+        <div class="card-title">
+          <h3>🔄 Chuỗi 7 bước theo dõi</h3>
+          <span class="small muted" id="wt-progress-lbl">0/7 bước đã kích hoạt</span>
+        </div>
+        <div class="progress pg-excel mb-2"><span id="wt-progress-bar" style="width:0%"></span></div>
+        <div id="wt-pipeline"></div>
+      </div>
+
+      <div class="card mt-3">
+        <div class="card-title">
+          <h3>👨‍🎓 Theo dõi tiến độ từng sinh viên</h3>
+          <div class="flex" style="gap:8px">
+            <input class="input" id="wt-st-search" placeholder="Tìm tên hoặc email sinh viên..." style="width:240px;padding:6px 11px;font-size:.82rem">
+            <select class="select" id="wt-st-filter" style="width:auto;padding:6px 10px;font-size:.82rem">
+              <option value="all">Tất cả sinh viên</option>
+              <option value="active">Đang hoạt động</option>
+              <option value="low">Tiến độ thấp (&lt; 50%)</option>
+            </select>
+          </div>
+        </div>
+        <div id="wt-students"></div>
+      </div>
+
+      <div class="grid grid-2 mt-3">
+        <div class="card">
+          <div class="card-title">
+            <h3>🤖 Bước 4–5: AI hỗ trợ phân tích & Người dùng duyệt</h3>
+            <span class="chip chip-violet">Tùy chọn</span>
+          </div>
+          <p class="small muted mb-2">Chọn nội dung cần AI phân tích/gợi ý theo vai trò, sau đó Chấp nhận, Chỉnh sửa, Từ chối hoặc Lưu vào nhật ký vận hành.</p>
+          <div class="flex flex-wrap mb-2" style="gap:8px">
+            <select class="select" id="wt-ai-topic" style="flex:1;min-width:200px"></select>
+            <button type="button" class="btn btn-word btn-sm" id="wt-ai-run">✨ AI Phân tích</button>
+          </div>
+          <div id="wt-ai-out"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <h3>✅ Bước 6–7: Hàng chờ duyệt & Nhật ký hoàn tất</h3>
+            <button type="button" class="btn btn-ghost btn-sm" id="wt-export">⬇ Xuất báo cáo</button>
+          </div>
+          <div id="wt-queue"></div>
+          <hr class="rule" style="margin:16px 0">
+          <b class="small">📋 Nhật ký quyết định đã lưu</b>
+          <div id="wt-log" class="mt-1"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../js/seed.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/workflow-tracker.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Logo 5: Textbook Grid Monogram (Phong cách giáo trình & neo-brutal) -->
+  <!-- Đổ bóng cứng chuẩn .sec-num -->
+  <rect x="8" y="8" width="52" height="52" rx="12" fill="#1b2130"/>
+  <!-- Khối chính nền giấy kem -->
+  <rect x="4" y="4" width="52" height="52" rx="12" fill="#fffdf6" stroke="#1b2130" stroke-width="3"/>
+  <!-- Lưới 3x3 tạo chữ T từ 4 ô Office + 1 ô ink -->
+  <rect x="12" y="13" width="11" height="10" rx="3" fill="#2451d8"/>
+  <rect x="24.5" y="13" width="11" height="10" rx="3" fill="#157a4a"/>
+  <rect x="37" y="13" width="11" height="10" rx="3" fill="#e04e1b"/>
+  <!-- Thân chữ T -->
+  <rect x="24.5" y="25" width="11" height="10" rx="3" fill="#1b2130"/>
+  <rect x="24.5" y="37" width="11" height="10" rx="3" fill="#e8a020"/>
+  <!-- Chấm phụ tinh tế ở 2 góc dưới -->
+  <rect x="12" y="37" width="10" height="10" rx="3" fill="#efe7d6"/>
+  <rect x="38" y="37" width="10" height="10" rx="3" fill="#efe7d6"/>
+</svg>
